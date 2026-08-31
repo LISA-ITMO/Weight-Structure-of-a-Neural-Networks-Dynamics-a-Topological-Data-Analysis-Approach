@@ -29,20 +29,20 @@ Classification task:
 
 ## Appendix B. Relationship between topological descriptors and model performance 
 
-The final part of the analysis focused on the relationship between the topology of the weight space and the predictive performance of the models. No consistent evolutionary pattern was identified for either mean lifetime or normalized persistent entropy when the neural network was considered as a single point cloud (Figure 8 and Figure A.8 of Appendix A) rather than as a collection of individual layers. This observation holds for both tabular and image datasets, suggesting that the absence of a clear relationship is independent of the data modality. These results suggest that analyzing the neural network as a single point cloud obscures the layer-specific topological transformations that occur during learning.
+The final part of the analysis focused on the relationship between the topology of the weight space and the predictive performance of the models. No consistent evolutionary pattern was identified for either mean lifetime or normalized persistent entropy when the neural network was considered as a single point cloud (Figure B.1 and Figure C.8) rather than as a collection of individual layers. This observation holds for both tabular and image datasets, suggesting that the absence of a clear relationship is independent of the data modality. These results suggest that analyzing the neural network as a single point cloud obscures the layer-specific topological transformations that occur during learning.
 
 |![Figure B.1](./figures/figure8.jpeg)|
 |:--:|
 |*Figure B.1 – Normalized persistent entropy over epochs for a) Bike, b) California, c) MNIST and d) CIFAR-10*|
 
-Unlike the above descriptors, LMN exhibited a consistent layer-wise evolution throughout training (Figures 9 and A.9). Namely, the last hidden layer remained clearly separated from the others, especially for networks trained on tabular datasets. Image datasets demonstrated substantially larger fluctuations, indicating a more complex evolution of the weight space during optimization. This suggests that learning from image data may require a more substantial topological reorganization of the weight space than learning from tabular data.
+Unlike the above descriptors, LMN exhibited a consistent layer-wise evolution throughout training (Figures B.2 and C.9). Namely, the last hidden layer remained clearly separated from the others, especially for networks trained on tabular datasets. Image datasets demonstrated substantially larger fluctuations, indicating a more complex evolution of the weight space during optimization. This suggests that learning from image data may require a more substantial topological reorganization of the weight space than learning from tabular data.
 This may imply that the final hidden layer is primarily responsible for adapting the learned representation to the available amount of training data.
 
 |![Figure B.2](./figures/figure9.jpeg)|
 |:--:|
 |*Figure B.2 – LMN per layers over epochs for a) Bike, b) California, c) MNIST and d) CIFAR-10 datasets*|
 
-In contrast to the layer-wise descriptors, AWLS and PMag demonstrate a remarkably consistent behavior across all considered datasets (Figures 10 and A.10). Both metrics increase monotonically throughout training, indicating a gradual accumulation of persistent geometric structures in the neural network weight space. This behavior is consistent with the progressive organization of the learned representations during optimization. The increase of AWLS reflects the growing persistence of topological structures, whereas the simultaneous increase of PMag indicates a progressively richer geometric organization of the weight space.
+In contrast to the layer-wise descriptors, AWLS and PMag demonstrate a remarkably consistent behavior across all considered datasets (Figures B.3 and C.10). Both metrics increase monotonically throughout training, indicating a gradual accumulation of persistent geometric structures in the neural network weight space. This behavior is consistent with the progressive organization of the learned representations during optimization. The increase of AWLS reflects the growing persistence of topological structures, whereas the simultaneous increase of PMag indicates a progressively richer geometric organization of the weight space.
 
 |![Figure B.3](./figures/figure10.jpeg)|
 |:--:|
