@@ -1,4 +1,4 @@
-# Weight-Structure-of-a-Neural-Networks-Dynamics-a-Topological-Data-Analysis-Approach
+# Dynamics of Neural Network Weight Structures: A Topological Data Analysis Approach
 
 ## Appendix A. Experimental setup description
 
